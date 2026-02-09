@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>التواصل - Pages Library</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="container">
+      <div class="header-content">
+        <div class="logo">
+          <div class="logo-icon">📚</div>
+          <span>Pages Library</span>
+        </div>
+        <nav>
+          <a href="index.html">الرئيسية</a>
+          <a href="about.html">من نحن</a>
+          <a href="services.html">الخدمات</a>
+          <a href="guide.html">دليل المكتبة</a>
+          <a href="contact.html" class="active">التواصل</a>
+        </nav>
+        <div class="auth-buttons">
+          <a href="login.html" class="btn btn-secondary">دخول</a>
+          <a href="register.html" class="btn btn-primary">إنشاء حساب</a>
+        </div>
+        <button class="menu-toggle">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container">
+      <div class="hero-content">
+        <h1>التواصل معنا</h1>
+        <p>نحن هنا للإجابة على جميع استفساراتك والمساعدة في أي مشكلة</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="bg-white">
+    <div class="container">
+      <div class="grid-2">
+        <!-- Contact Form -->
+        <div>
+          <h2 style="color: var(--primary-color); margin-bottom: 2rem;">أرسل لنا رسالة</h2>
+          <form id="contactForm">
+            <div class="form-group">
+              <label for="name">الاسم</label>
+              <input type="text" id="name" name="name" placeholder="أدخل اسمك" required>
+            </div>
+
+            <div class="form-group">
+              <label for="contactEmail">البريد الإلكتروني</label>
+              <input type="email" id="contactEmail" name="email" placeholder="أدخل بريدك الإلكتروني" required>
+            </div>
+
+            <div class="form-group">
+              <label for="subject">الموضوع</label>
+              <input type="text" id="subject" name="subject" placeholder="أدخل موضوع الرسالة" required>
+            </div>
+
+            <div class="form-group">
+              <label for="message">الرسالة</label>
+              <textarea id="message" name="message" placeholder="أدخل رسالتك" required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-block">إرسال الرسالة</button>
+          </form>
+        </div>
+
+        <!-- Contact Info -->
+        <div>
+          <h2 style="color: var(--primary-color); margin-bottom: 2rem;">معلومات التواصل</h2>
+          
+          <div style="margin-bottom: 2rem; display: flex; gap: 1rem;">
+            <div style="font-size: 1.5rem;">✉️</div>
+            <div>
+              <h3 style="margin-bottom: 0.5rem;">البريد الإلكتروني</h3>
+              <p style="color: var(--text-light); margin-bottom: 0.5rem;">Hoda@library.com</p>
+              <p style="color: var(--text-light);">support@library.com</p>
+            </div>
+          </div>
+
+          <div style="margin-bottom: 2rem; display: flex; gap: 1rem;">
+            <div style="font-size: 1.5rem;">📞</div>
+            <div>
+              <h3 style="margin-bottom: 0.5rem;">الهاتف</h3>
+              <p style="color: var(--text-light); margin-bottom: 0.5rem;">+966 50 230 4601</p>
+              <p style="color: var(--text-light);">+966 50 230 4601</p>
+            </div>
+          </div>
+
+          <div style="margin-bottom: 2rem; display: flex; gap: 1rem;">
+            <div style="font-size: 1.5rem;">📍</div>
+            <div>
+              <h3 style="margin-bottom: 0.5rem;">العنوان</h3>
+              <p style="color: var(--text-light); margin-bottom: 0.5rem;">الرياض، المملكة العربية السعودية</p>
+              <p style="color: var(--text-light);">جامعة طيبة - مكتب المكتبة الرقمية</p>
+            </div>
+          </div>
+
+          <div class="card" style="background-color: #f0fdfa; border-color: var(--primary-color);">
+            <h3 style="margin-bottom: 1rem;">ساعات العمل</h3>
+            <p style="margin-bottom: 0.5rem;">   من السبت الى الخميس على مدار الساعة </p>
+            <p style="margin-bottom: 0;">الجمعة: مغلق</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-section">
+          <h3>Pages Library</h3>
+          <p>مكتبة رقمية متطورة توفر حلول إدارة الكتب والاستعارة الرقمية للمؤسسات التعليمية.</p>
+        </div>
+        <div class="footer-section">
+          <h3>روابط سريعة</h3>
+          <a href="index.html">الرئيسية</a>
+          <a href="about.html">من نحن</a>
+          <a href="services.html">الخدمات</a>
+          <a href="guide.html">دليل المكتبة</a>
+        </div>
+        <div class="footer-section">
+          <h3>تواصل معنا</h3>
+          <p>البريد الإلكتروني: Hoda@library.com</p>
+          <p>الهاتف: +966 50 230 4601</p>
+          <p>الموقع: Riyadh, Saudi Arabia</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Pages Library. جميع الحقوق محفوظة.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

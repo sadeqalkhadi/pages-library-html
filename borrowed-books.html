@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>الكتب المستعارة - Pages Library</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="container">
+      <div class="header-content">
+        <div class="logo">
+          <div class="logo-icon">📚</div>
+          <span>Pages Library</span>
+        </div>
+        <nav>
+          <a href="index.html">الرئيسية</a>
+          <a href="about.html">من نحن</a>
+          <a href="services.html">الخدمات</a>
+          <a href="guide.html">دليل المكتبة</a>
+          <a href="contact.html">التواصل</a>
+        </nav>
+        <div class="auth-buttons">
+          <a href="login.html" class="btn btn-secondary">دخول</a>
+          <a href="register.html" class="btn btn-primary">إنشاء حساب</a>
+        </div>
+        <button class="menu-toggle">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Section -->
+  <section style="padding: 3rem 0; background-color: #f5f5f4;">
+    <div class="container">
+      <h1 style="color: var(--primary-color); margin-bottom: 0.5rem;">الكتب المستعارة</h1>
+      <p style="color: var(--text-light); margin-bottom: 2rem;">تابع الكتب المستعارة وتاريخ الاستحقاق</p>
+
+      <!-- Table -->
+      <div style="background-color: white; border-radius: 12px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); overflow: hidden;">
+        <div style="overflow-x: auto;">
+          <table>
+            <thead>
+              <tr>
+                <th>عنوان الكتاب</th>
+                <th>المؤلف</th>
+                <th>الحالة</th>
+                <th>تاريخ الاستعارة</th>
+                <th>تاريخ الاستحقاق</th>
+                <th>الإجراء</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>مقدمة إلى البرمجة</td>
+                <td>جون دو</td>
+                <td><span class="badge badge-success">مستعار</span></td>
+                <td>2025-12-01</td>
+                <td>2025-12-15</td>
+                <td><button class="btn btn-primary" style="padding: 0.5rem 1rem; font-size: 0.9rem;">إرجاع</button></td>
+              </tr>
+              <tr>
+                <td>الرياضيات المتقدمة</td>
+                <td>جين سميث</td>
+                <td><span class="badge badge-danger">متأخر</span></td>
+                <td>2025-11-15</td>
+                <td>2025-11-30</td>
+                <td><button class="btn btn-primary" style="padding: 0.5rem 1rem; font-size: 0.9rem;">إرجاع</button></td>
+              </tr>
+              <tr>
+                <td>تاريخ العلوم</td>
+                <td>ألبرت نيوتن</td>
+                <td><span class="badge badge-success">مستعار</span></td>
+                <td>2025-10-01</td>
+                <td>2025-10-15</td>
+                <td><button class="btn btn-primary" style="padding: 0.5rem 1rem; font-size: 0.9rem;">إرجاع</button></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-section">
+          <h3>Pages Library</h3>
+          <p>مكتبة رقمية متطورة توفر حلول إدارة الكتب والاستعارة الرقمية للمؤسسات التعليمية.</p>
+        </div>
+        <div class="footer-section">
+          <h3>روابط سريعة</h3>
+          <a href="index.html">الرئيسية</a>
+          <a href="about.html">من نحن</a>
+          <a href="services.html">الخدمات</a>
+          <a href="guide.html">دليل المكتبة</a>
+        </div>
+        <div class="footer-section">
+          <h3>تواصل معنا</h3>
+          <p>البريد الإلكتروني: pages@library.com</p>
+          <p>الهاتف: +966 (12) 345-6789</p>
+          <p>الموقع: Riyadh, Saudi Arabia</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 Pages Library. جميع الحقوق محفوظة.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

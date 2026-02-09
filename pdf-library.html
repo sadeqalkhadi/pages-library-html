@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>مكتبة PDF - Pages Library</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="container">
+      <div class="header-content">
+        <div class="logo">
+          <div class="logo-icon">📚</div>
+          <span>Pages Library</span>
+        </div>
+        <nav>
+          <a href="index.html">الرئيسية</a>
+          <a href="about.html">من نحن</a>
+          <a href="services.html">الخدمات</a>
+          <a href="guide.html">دليل المكتبة</a>
+          <a href="contact.html">التواصل</a>
+        </nav>
+        <div class="auth-buttons">
+          <a href="login.html" class="btn btn-secondary">دخول</a>
+          <a href="register.html" class="btn btn-primary">إنشاء حساب</a>
+        </div>
+        <button class="menu-toggle">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Section -->
+  <section style="padding: 3rem 0; background-color: #f5f5f4;">
+    <div class="container">
+      <h1 style="color: var(--primary-color); margin-bottom: 0.5rem;">مكتبة PDF</h1>
+      <p style="color: var(--text-light); margin-bottom: 2rem;">ابحث واقرأ كتبك المفضلة أونلاين</p>
+
+      <!-- Search Bar -->
+      <div style="margin-bottom: 2rem; display: flex; gap: 1rem;">
+        <input type="text" placeholder="ابحث حسب عنوان الكتاب أو المؤلف" style="flex: 1; padding: 0.75rem; border: 1px solid var(--border-color); border-radius: 8px; font-family: inherit;">
+        <button class="btn btn-primary">بحث</button>
+      </div>
+
+      <!-- Books Grid -->
+      <div class="grid-4">
+        <div class="card" style="text-align: center;">
+          <div style="width: 100%; height: 150px; background: linear-gradient(135deg, var(--primary-color), var(--primary-light)); border-radius: 8px; margin-bottom: 1rem; display: flex; align-items: center; justify-content: center; font-size: 3rem;">📄</div>
+          <h3 style="margin-bottom: 0.5rem;">مقدمة إلى البرمجة</h3>
+          <p style="color: var(--text-light); margin-bottom: 1rem;">جون دو</p>
+          <button class="btn btn-primary btn-block">اقرأ PDF</button>
+        </div>
+
+        <div class="card" style="text-align: center;">
+          <div style="width: 100%; height: 150px; background: linear-gradient(135deg, var(--primary-color), var(--primary-light)); border-radius: 8px; margin-bottom: 1rem; display: flex; align-items: center; justify-content: center; font-size: 3rem;">📄</div>
+          <h3 style="margin-bottom: 0.5rem;">الرياضيات المتقدمة</h3>
+          <p style="color: var(--text-light); margin-bottom: 1rem;">جين سميث</p>
+          <button class="btn btn-primary btn-block">اقرأ PDF</button>
+        </div>
+
+        <div class="card" style="text-align: center;">
+          <div style="width: 100%; height: 150px; background: linear-gradient(135deg, var(--primary-color), var(--primary-light)); border-radius: 8px; margin-bottom: 1rem; display: flex; align-items: center; justify-content: center; font-size: 3rem;">📄</div>
+          <h3 style="margin-bottom: 0.5rem;">تاريخ العلوم</h3>
+          <p style="color: var(--text-light); margin-bottom: 1rem;">ألبرت نيوتن</p>
+          <button class="btn btn-primary btn-block">اقرأ PDF</button>
+        </div>
+
+        <div class="card" style="text-align: center;">
+          <div style="width: 100%; height: 150px; background: linear-gradient(135deg, var(--primary-color), var(--primary-light)); border-radius: 8px; margin-bottom: 1rem; display: flex; align-items: center; justify-content: center; font-size: 3rem;">📄</div>
+          <h3 style="margin-bottom: 0.5rem;">الأدب الإنجليزي</h3>
+          <p style="color: var(--text-light); margin-bottom: 1rem;">وليام شكسبير</p>
+          <button class="btn btn-primary btn-block">اقرأ PDF</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-section">
+          <h3>Pages Library</h3>
+          <p>مكتبة رقمية متطورة توفر حلول إدارة الكتب والاستعارة الرقمية للمؤسسات التعليمية.</p>
+        </div>
+        <div class="footer-section">
+          <h3>روابط سريعة</h3>
+          <a href="index.html">الرئيسية</a>
+          <a href="about.html">من نحن</a>
+          <a href="services.html">الخدمات</a>
+          <a href="guide.html">دليل المكتبة</a>
+        </div>
+        <div class="footer-section">
+          <h3>تواصل معنا</h3>
+          <p>البريد الإلكتروني: pages@library.com</p>
+          <p>الهاتف: +966 (12) 345-6789</p>
+          <p>الموقع: Riyadh, Saudi Arabia</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 Pages Library. جميع الحقوق محفوظة.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
